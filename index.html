@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Todos os meus projetos e sites em um só lugar.">
+  <title>Minha Central de Sites</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">✦</span><span>MINHA<span class="brand-accent">CENTRAL</span></span></a><span class="top-note"><i></i> MEUS PROJETOS, EM UM SÓ LUGAR</span></header>
+  <main class="shell">
+    <section class="hero"><div class="eyebrow"><span></span> PORTFÓLIO PESSOAL</div><h1>Seu universo digital.<br><span>Em um só lugar.</span></h1><p class="hero-copy">Uma central para encontrar, explorar e acessar todos os meus projetos.</p>
+      <div class="hero-stats"><div><strong id="site-count">—</strong><span>PROJETOS</span></div><div class="stat-divider"></div><div><strong id="category-count">—</strong><span>CATEGORIAS</span></div></div>
+    </section>
+    <section class="catalog">
+      <div class="catalog-head"><div><div class="eyebrow">EXPLORAR</div><h2>Meus projetos<span class="accent-dot">.</span></h2></div><div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Pesquisar projetos..." aria-label="Pesquisar projetos"></div></div>
+      <nav id="filters" class="filters" aria-label="Filtrar por categoria"></nav>
+      <div id="project-grid" class="project-grid" aria-live="polite"></div>
+      <div id="empty" class="empty-state" hidden><span>⌕</span><h3>Nenhum projeto encontrado</h3><p>Tente outro termo ou categoria.</p></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Minha Central de Sites</span><span>FEITO PARA ORGANIZAR IDEIAS <b>✦</b></span></footer>
+  <script src="script.js"></script>
+</body></html>

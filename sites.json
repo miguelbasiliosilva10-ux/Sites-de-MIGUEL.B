@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "categories": [
+    "Ferramentas",
+    "Projetos",
+    "Jogos",
+    "Pessoal"
+  ],
+  "theme": {
+    "accent": "#778bff",
+    "background": "#080b16"
+  },
+  "sites": [
+    {
+      "id": "wokwi",
+      "name": "Wokwi",
+      "description": "Simulador online para projetos com Arduino e eletrônica.",
+      "url": "https://wokwi.com/",
+      "category": "Ferramentas",
+      "logo": "https://wokwi.com/favicon.ico",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "Repositórios, códigos e projetos de desenvolvimento.",
+      "url": "https://github.com/",
+      "category": "Ferramentas",
+      "logo": "https://github.githubassets.com/favicons/favicon.svg",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "meu-projeto",
+      "name": "Meu próximo projeto",
+      "description": "Adicione aqui uma descrição para seu novo site.",
+      "url": "https://example.com/",
+      "category": "Projetos",
+      "logo": "",
+      "order": 3,
+      "enabled": true
+    }
+  ]
+}
